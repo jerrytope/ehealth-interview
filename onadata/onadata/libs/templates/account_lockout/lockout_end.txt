@@ -1,0 +1,12 @@
+{% load i18n %}
+{% blocktranslate with username=username %}
+Hi {{ username }},
+
+IP {{ remote_ip }} is no longer locked out of Ona, you can now log in to your account.
+
+Thank you for choosing Ona!
+
+Please contact us at {{ support_email }} with any questions, we're always happy to help.
+
+The Team at Ona
+{% endblocktranslate %}

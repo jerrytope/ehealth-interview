@@ -1,0 +1,14 @@
+{% load i18n %}
+{% blocktranslate with lockout_time=lockout_time username=username %}
+Hi {{ username }},
+
+IP {{ remote_ip }} has been locked out from your Ona account because the user has entered too many wrong passwords.
+
+Please wait for {{ lockout_time }} minutes before trying to access your account again.
+
+If this was not you, you can reach out to our support team for help, {{ support_email }}.
+
+Thank you for choosing Ona!
+
+The Team at Ona
+{% endblocktranslate %}

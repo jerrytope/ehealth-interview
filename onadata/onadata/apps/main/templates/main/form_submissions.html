@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Submissions for {{ form_id }}</title>
+    <style>
+        body { font-family: monospace; margin: 20px; }
+        pre { background: #f4f4f4; padding: 10px; border: 1px solid #ddd; overflow-x: auto; }
+        .info { margin-bottom: 20px; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Form Submissions for ID: {{ form_id }}</h1>
+    <div class="info">
+        <p>Total submissions: {{ total_count }}</p>
+        {% if total_count == 0 %}
+            <p>No submissions found.</p>
+        {% endif %}
+    </div>
+    {% if submissions %}
+        <h2>Raw JSON Data:</h2>
+        <pre>{{ submissions|safe }}</pre>
+    {% else %}
+        <p class="error">No data to display.</p>
+    {% endif %}
+</body>
+</html>
